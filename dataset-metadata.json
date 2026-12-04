@@ -1,0 +1,32 @@
+{
+  "title": "Global Tech, AI & Finance Stated-Salary Benchmarks (2026)",
+  "id": "tivrin/global-salary-benchmarks-2026",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0"
+    }
+  ],
+  "subtitle": "Employer-stated 2026 salary medians and P25-P75 bands across Tech, AI/ML, Finance & Consulting",
+  "description": "Weekly-refreshed open compensation benchmark dataset built strictly from live employer-stated full-time pay on verified company career portals indexed by Tivrin (https://tivrin.com). Covers Software Engineering, AI/ML, Data Science, DevOps, Product Management, Finance, Audit, Accounting, and Management Consulting across national markets, major city hubs, and experience tiers (fresher, 1-3, 3-7, 7+ years). Capped at 3 postings per employer per cohort to prevent skew. Contains zero PII.",
+  "keywords": [
+    "salaries",
+    "compensation",
+    "employment",
+    "artificial intelligence",
+    "software engineering",
+    "finance",
+    "data science",
+    "careers",
+    "labor market"
+  ],
+  "resources": [
+    {
+      "path": "data/global_salary_benchmarks_2026.csv",
+      "description": "Role x Country/City employer-stated salary medians, P25-P75 ranges, currencies, and verified posting counts."
+    },
+    {
+      "path": "data/experience_band_salaries_2026.csv",
+      "description": "Experience-band stated salary progression (fresher, 1-3, 3-7, 7+, overall) across career fields."
+    }
+  ]
+}

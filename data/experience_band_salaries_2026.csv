@@ -1,0 +1,60 @@
+domain,field_id,field_name,experience_band,currency,median_annual,p25_annual,p75_annual,median_display,p25_p75_display,verified_postings,fresher_share_percent,internship_stipend_monthly,citation_url,as_of_date
+Tech & Engineering,software,Software developers,overall,INR,1070000,450000,2250000,₹10.7 L a year,₹4.5 L – ₹22.5 L a year,436,2.2,,https://tivrin.com/guides/software-developer,2026-12-03
+Tech & Engineering,software,Software developers,fresher,INR,300000,180000,558000,₹3 L a year,₹1.8 L – ₹5.6 L a year,54,2.2,,https://tivrin.com/guides/software-developer,2026-12-03
+Tech & Engineering,software,Software developers,1-3,INR,575000,378000,1000000,₹5.8 L a year,₹3.8 L – ₹10 L a year,124,2.2,,https://tivrin.com/guides/software-developer,2026-12-03
+Tech & Engineering,software,Software developers,3-7,INR,1500000,900000,2250000,₹15 L a year,₹9 L – ₹22.5 L a year,214,2.2,,https://tivrin.com/guides/software-developer,2026-12-03
+Tech & Engineering,software,Software developers,7+,INR,2500000,1150000,3900000,₹25 L a year,₹11.5 L – ₹39 L a year,106,2.2,,https://tivrin.com/guides/software-developer,2026-12-03
+AI & Data,data-science,Data science and AI,overall,INR,1260000,401000,2250000,₹12.6 L a year,₹4 L – ₹22.5 L a year,136,2.7,,https://tivrin.com/guides/data-science-and-ai,2026-12-03
+AI & Data,data-science,Data science and AI,fresher,INR,330000,270000,580000,₹3.3 L a year,₹2.7 L – ₹5.8 L a year,20,2.7,,https://tivrin.com/guides/data-science-and-ai,2026-12-03
+AI & Data,data-science,Data science and AI,1-3,INR,670000,330000,900000,₹6.7 L a year,₹3.3 L – ₹9 L a year,27,2.7,,https://tivrin.com/guides/data-science-and-ai,2026-12-03
+AI & Data,data-science,Data science and AI,3-7,INR,1350000,700000,2200000,₹13.5 L a year,₹7 L – ₹22 L a year,65,2.7,,https://tivrin.com/guides/data-science-and-ai,2026-12-03
+AI & Data,data-science,Data science and AI,7+,INR,2350000,1400000,3500000,₹23.5 L a year,₹14 L – ₹35 L a year,42,2.7,,https://tivrin.com/guides/data-science-and-ai,2026-12-03
+AI & Data,data-analytics,Data analysts,overall,INR,665000,400000,1400000,₹6.7 L a year,₹4 L – ₹14 L a year,64,5.5,,https://tivrin.com/guides/data-analytics,2026-12-03
+AI & Data,data-analytics,Data analysts,3-7,INR,900000,500000,1400000,₹9 L a year,₹5 L – ₹14 L a year,28,5.5,,https://tivrin.com/guides/data-analytics,2026-12-03
+Tech & Engineering,devops,Cloud and DevOps,overall,INR,1300000,700000,2200000,₹13 L a year,₹7 L – ₹22 L a year,72,1.9,,https://tivrin.com/guides/cloud-and-devops,2026-12-03
+Tech & Engineering,devops,Cloud and DevOps,3-7,INR,1500000,850000,2100000,₹15 L a year,₹8.5 L – ₹21 L a year,37,1.9,,https://tivrin.com/guides/cloud-and-devops,2026-12-03
+Tech & Engineering,security,Warehouse jobs,overall,INR,259000,210000,470000,₹2.6 L a year,₹2.1 L – ₹4.7 L a year,82,27.3,,https://tivrin.com/guides/warehouse-and-security,2026-12-03
+Tech & Engineering,security,Warehouse jobs,fresher,INR,213000,174000,249000,₹2.1 L a year,₹1.7 L – ₹2.5 L a year,41,27.3,,https://tivrin.com/guides/warehouse-and-security,2026-12-03
+Tech & Engineering,security,Warehouse jobs,1-3,INR,300000,250000,450000,₹3 L a year,₹2.5 L – ₹4.5 L a year,27,27.3,,https://tivrin.com/guides/warehouse-and-security,2026-12-03
+Tech & Engineering,frontend,Office admin and front desk,overall,INR,264000,180000,396000,₹2.6 L a year,₹1.8 L – ₹4 L a year,104,24.2,,https://tivrin.com/guides/office-admin-and-front-desk,2026-12-03
+Tech & Engineering,frontend,Office admin and front desk,fresher,INR,210000,150000,240000,₹2.1 L a year,₹1.5 L – ₹2.4 L a year,39,24.2,,https://tivrin.com/guides/office-admin-and-front-desk,2026-12-03
+Tech & Engineering,frontend,Office admin and front desk,1-3,INR,312000,210000,360000,₹3.1 L a year,₹2.1 L – ₹3.6 L a year,46,24.2,,https://tivrin.com/guides/office-admin-and-front-desk,2026-12-03
+Tech & Engineering,qa,Quality (QA/QC),overall,INR,450000,258000,700000,₹4.5 L a year,₹2.6 L – ₹7 L a year,56,6.5,,https://tivrin.com/guides/quality-qa-qc,2026-12-03
+Tech & Engineering,qa,Quality (QA/QC),1-3,INR,330000,258000,425000,₹3.3 L a year,₹2.6 L – ₹4.3 L a year,20,6.5,,https://tivrin.com/guides/quality-qa-qc,2026-12-03
+Tech & Engineering,qa,Quality (QA/QC),3-7,INR,550000,400000,650000,₹5.5 L a year,₹4 L – ₹6.5 L a year,20,6.5,,https://tivrin.com/guides/quality-qa-qc,2026-12-03
+Product & Design,product,Product managers,overall,INR,2000000,1100000,3000000,₹20 L a year,₹11 L – ₹30 L a year,54,1.6,,https://tivrin.com/guides/product-manager,2026-12-03
+Product & Design,product,Product managers,3-7,INR,2250000,1400000,3155000,₹22.5 L a year,₹14 L – ₹31.6 L a year,26,1.6,,https://tivrin.com/guides/product-manager,2026-12-03
+Product & Design,design,Graphic designers,overall,INR,480000,270000,720000,₹4.8 L a year,₹2.7 L – ₹7.2 L a year,61,7.2,,https://tivrin.com/guides/graphic-design,2026-12-03
+Product & Design,design,Graphic designers,1-3,INR,450000,350000,550000,₹4.5 L a year,₹3.5 L – ₹5.5 L a year,31,7.2,,https://tivrin.com/guides/graphic-design,2026-12-03
+Finance & Consulting,accounting,Accounting & taxation,overall,INR,360000,228000,600000,₹3.6 L a year,₹2.3 L – ₹6 L a year,225,,,https://tivrin.com/salaries/role/accounting,2026-12-04
+Business & GTM,marketing,Marketing,overall,INR,510000,288000,1000000,₹5.1 L a year,₹2.9 L – ₹10 L a year,288,8.4,,https://tivrin.com/guides/marketing,2026-12-03
+Business & GTM,marketing,Marketing,fresher,INR,210000,162000,300000,₹2.1 L a year,₹1.6 L – ₹3 L a year,69,8.4,,https://tivrin.com/guides/marketing,2026-12-03
+Business & GTM,marketing,Marketing,1-3,INR,400000,270000,600000,₹4 L a year,₹2.7 L – ₹6 L a year,106,8.4,,https://tivrin.com/guides/marketing,2026-12-03
+Business & GTM,marketing,Marketing,3-7,INR,900000,570000,1350000,₹9 L a year,₹5.7 L – ₹13.5 L a year,105,8.4,,https://tivrin.com/guides/marketing,2026-12-03
+Business & GTM,marketing,Marketing,7+,INR,2250000,1100000,3300000,₹22.5 L a year,₹11 L – ₹33 L a year,32,8.4,,https://tivrin.com/guides/marketing,2026-12-03
+Business & GTM,sales,Sales,overall,INR,360000,216000,810000,₹3.6 L a year,₹2.2 L – ₹8.1 L a year,826,23,,https://tivrin.com/guides/sales,2026-12-03
+Business & GTM,sales,Sales,fresher,INR,225000,180000,318000,₹2.3 L a year,₹1.8 L – ₹3.2 L a year,394,23,,https://tivrin.com/guides/sales,2026-12-03
+Business & GTM,sales,Sales,1-3,INR,410000,270000,600000,₹4.1 L a year,₹2.7 L – ₹6 L a year,259,23,,https://tivrin.com/guides/sales,2026-12-03
+Business & GTM,sales,Sales,3-7,INR,800000,510000,1400000,₹8 L a year,₹5.1 L – ₹14 L a year,220,23,,https://tivrin.com/guides/sales,2026-12-03
+Business & GTM,sales,Sales,7+,INR,1750000,900000,2750000,₹17.5 L a year,₹9 L – ₹27.5 L a year,87,23,,https://tivrin.com/guides/sales,2026-12-03
+Business & GTM,hr,HR,overall,INR,420000,240000,700000,₹4.2 L a year,₹2.4 L – ₹7 L a year,321,9.9,,https://tivrin.com/guides/hr-and-recruiting,2026-12-03
+Business & GTM,hr,HR,fresher,INR,240000,180000,350000,₹2.4 L a year,₹1.8 L – ₹3.5 L a year,100,9.9,,https://tivrin.com/guides/hr-and-recruiting,2026-12-03
+Business & GTM,hr,HR,1-3,INR,420000,325000,525000,₹4.2 L a year,₹3.3 L – ₹5.3 L a year,88,9.9,,https://tivrin.com/guides/hr-and-recruiting,2026-12-03
+Business & GTM,hr,HR,3-7,INR,550000,420000,850000,₹5.5 L a year,₹4.2 L – ₹8.5 L a year,117,9.9,,https://tivrin.com/guides/hr-and-recruiting,2026-12-03
+Business & GTM,hr,HR,7+,INR,1300000,600000,1900000,₹13 L a year,₹6 L – ₹19 L a year,38,9.9,,https://tivrin.com/guides/hr-and-recruiting,2026-12-03
+Operations,supply-chain,Supply chain and logistics,overall,INR,360000,228000,750000,₹3.6 L a year,₹2.3 L – ₹7.5 L a year,193,9,,https://tivrin.com/guides/supply-chain-and-logistics,2026-12-03
+Operations,supply-chain,Supply chain and logistics,fresher,INR,215000,180000,270000,₹2.2 L a year,₹1.8 L – ₹2.7 L a year,62,9,,https://tivrin.com/guides/supply-chain-and-logistics,2026-12-03
+Operations,supply-chain,Supply chain and logistics,1-3,INR,360000,270000,550000,₹3.6 L a year,₹2.7 L – ₹5.5 L a year,76,9,,https://tivrin.com/guides/supply-chain-and-logistics,2026-12-03
+Operations,supply-chain,Supply chain and logistics,3-7,INR,600000,426000,840000,₹6 L a year,₹4.3 L – ₹8.4 L a year,73,9,,https://tivrin.com/guides/supply-chain-and-logistics,2026-12-03
+Operations,supply-chain,Supply chain and logistics,7+,INR,1225000,900000,2000000,₹12.3 L a year,₹9 L – ₹20 L a year,27,9,,https://tivrin.com/guides/supply-chain-and-logistics,2026-12-03
+Core Engineering,mechanical,Mechanical engineers,overall,INR,450000,258000,800000,₹4.5 L a year,₹2.6 L – ₹8 L a year,129,6.8,,https://tivrin.com/guides/mechanical-engineering,2026-12-03
+Core Engineering,mechanical,Mechanical engineers,fresher,INR,240000,175000,300000,₹2.4 L a year,₹1.8 L – ₹3 L a year,37,6.8,,https://tivrin.com/guides/mechanical-engineering,2026-12-03
+Core Engineering,mechanical,Mechanical engineers,1-3,INR,350000,258000,450000,₹3.5 L a year,₹2.6 L – ₹4.5 L a year,38,6.8,,https://tivrin.com/guides/mechanical-engineering,2026-12-03
+Core Engineering,mechanical,Mechanical engineers,3-7,INR,500000,355000,700000,₹5 L a year,₹3.6 L – ₹7 L a year,56,6.8,,https://tivrin.com/guides/mechanical-engineering,2026-12-03
+Core Engineering,civil,Civil engineers,overall,INR,360000,240000,750000,₹3.6 L a year,₹2.4 L – ₹7.5 L a year,73,6.1,,https://tivrin.com/guides/civil-engineering,2026-12-03
+Core Engineering,civil,Civil engineers,1-3,INR,350000,246000,410000,₹3.5 L a year,₹2.5 L – ₹4.1 L a year,25,6.1,,https://tivrin.com/guides/civil-engineering,2026-12-03
+Core Engineering,civil,Civil engineers,3-7,INR,550000,420000,1100000,₹5.5 L a year,₹4.2 L – ₹11 L a year,20,6.1,,https://tivrin.com/guides/civil-engineering,2026-12-03
+Tech & Engineering,it-support,IT support and networking,overall,INR,450000,300000,1150000,₹4.5 L a year,₹3 L – ₹11.5 L a year,85,6.3,,https://tivrin.com/guides/it-support-and-networking,2026-12-03
+Tech & Engineering,it-support,IT support and networking,fresher,INR,275000,210000,300000,₹2.8 L a year,₹2.1 L – ₹3 L a year,20,6.3,,https://tivrin.com/guides/it-support-and-networking,2026-12-03
+Tech & Engineering,it-support,IT support and networking,1-3,INR,380000,330000,550000,₹3.8 L a year,₹3.3 L – ₹5.5 L a year,30,6.3,,https://tivrin.com/guides/it-support-and-networking,2026-12-03
+Tech & Engineering,it-support,IT support and networking,3-7,INR,844000,500000,1150000,₹8.4 L a year,₹5 L – ₹11.5 L a year,29,6.3,,https://tivrin.com/guides/it-support-and-networking,2026-12-03

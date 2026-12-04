@@ -1,0 +1,50 @@
+domain,field_id,role_label,country,city,currency,period,median_display,p25_p75_display,median_annual,p25_annual,p75_annual,verified_postings,citation_url,as_of_date
+Tech & Engineering,software,Software Engineering,US,All Cities,USD,year,$240k/yr,$205k/yr – $285k/yr,240000,205000,285000,21,https://tivrin.com/us/jobs,2026-12-04
+Tech & Engineering,software,Software Engineering,IN,All Cities,INR,year,₹9 L a year,₹4.2 L – ₹22 L a year,900000,420000,2200000,462,https://tivrin.com/c/ai/pay/software,2026-12-04
+AI & Data,data-science,"AI, Machine Learning & Data Science",US,All Cities,USD,year,$277.5k/yr,$242.5k/yr – $300k/yr,277500,242500,300000,13,https://tivrin.com/us/jobs,2026-12-04
+AI & Data,data-science,"AI, Machine Learning & Data Science",IN,All Cities,INR,year,₹15 L a year,₹7 L – ₹31.5 L a year,1500000,700000,3150000,161,https://tivrin.com/c/ai/pay/data-science,2026-12-04
+AI & Data,data-analytics,Data & Business Analytics,IN,All Cities,INR,year,₹8.3 L a year,₹4 L – ₹14 L a year,830000,400000,1400000,121,https://tivrin.com/c/ai/pay/data-analytics,2026-12-04
+Tech & Engineering,devops,DevOps & Cloud Engineering,IN,All Cities,INR,year,₹13 L a year,₹6 L – ₹21.8 L a year,1300000,600000,2180000,80,https://tivrin.com/c/ai/pay/devops,2026-12-04
+Tech & Engineering,security,Cybersecurity Engineering,IN,All Cities,INR,year,₹7 L a year,₹4.2 L – ₹12.5 L a year,700000,420000,1250000,56,https://tivrin.com/c/ai/pay/security,2026-12-04
+Tech & Engineering,frontend,Frontend & Mobile Engineering,IN,All Cities,INR,year,₹8 L a year,₹3.1 L – ₹15 L a year,800000,310000,1500000,89,https://tivrin.com/c/ai/pay/frontend,2026-12-04
+Tech & Engineering,qa,QA & Test Engineering,IN,All Cities,INR,year,₹8 L a year,₹4 L – ₹13.5 L a year,800000,400000,1350000,89,https://tivrin.com/c/ai/pay/qa,2026-12-04
+Product & Design,product,Product Management,IN,All Cities,INR,year,₹21.5 L a year,₹12.5 L – ₹32.5 L a year,2150000,1250000,3250000,55,https://tivrin.com/c/ai/pay/product,2026-12-04
+Product & Design,design,UI/UX & Product Design,IN,All Cities,INR,year,₹8 L a year,₹4.2 L – ₹12 L a year,800000,420000,1200000,58,https://tivrin.com/c/ai/pay/design,2026-12-04
+Finance & Consulting,finance,"Finance, Audit & Banking",IN,All Cities,INR,year,₹4.2 L a year,₹2.5 L – ₹12.5 L a year,420000,250000,1250000,335,https://tivrin.com/c/ai/pay/finance,2026-12-04
+Finance & Consulting,accounting,"Accounting, Financial Reporting & CA/CPA",IN,All Cities,INR,year,₹3.6 L a year,₹2.3 L – ₹6 L a year,360000,230000,600000,225,https://tivrin.com/c/ai/pay/accounting,2026-12-04
+Finance & Consulting,consulting,Management Consulting & Strategy,IN,All Cities,INR,year,₹8 L a year,₹4 L – ₹19 L a year,800000,400000,1900000,214,https://tivrin.com/c/ai/pay/consulting,2026-12-04
+Corporate,legal,Legal & Compliance,IN,All Cities,INR,year,₹5.8 L a year,₹3.3 L – ₹11.5 L a year,580000,330000,1150000,80,https://tivrin.com/c/ai/pay/legal,2026-12-04
+Business & GTM,marketing,Marketing & Growth,IN,All Cities,INR,year,₹5 L a year,₹2.8 L – ₹11 L a year,500000,280000,1100000,373,https://tivrin.com/c/ai/pay/marketing,2026-12-04
+Business & GTM,sales,Enterprise & B2B Sales,IN,All Cities,INR,year,₹3.9 L a year,₹2.3 L – ₹9 L a year,390000,230000,900000,988,https://tivrin.com/c/ai/pay/sales,2026-12-04
+Operations,operations,Operations & Program Management,IN,All Cities,INR,year,₹3.3 L a year,₹2.1 L – ₹7 L a year,330000,210000,700000,394,https://tivrin.com/c/ai/pay/operations,2026-12-04
+Operations,supply-chain,Supply Chain & Logistics,IN,All Cities,INR,year,₹4.5 L a year,₹2.6 L – ₹9 L a year,450000,260000,900000,193,https://tivrin.com/c/ai/pay/supply-chain,2026-12-04
+Business & GTM,hr,Human Resources & Talent Acquisition,IN,All Cities,INR,year,₹4 L a year,₹2.4 L – ₹6.8 L a year,400000,240000,680000,331,https://tivrin.com/c/ai/pay/hr,2026-12-04
+Core Engineering,mechanical,Mechanical & Production Engineering,IN,All Cities,INR,year,₹4.5 L a year,₹2.5 L – ₹9.6 L a year,450000,250000,960000,198,https://tivrin.com/c/ai/pay/mechanical,2026-12-04
+Core Engineering,electrical,Electrical & Electronics Engineering,IN,All Cities,INR,year,₹4.5 L a year,₹3 L – ₹12 L a year,450000,300000,1200000,132,https://tivrin.com/c/ai/pay/electrical,2026-12-04
+Core Engineering,civil,Civil & Construction Engineering,IN,All Cities,INR,year,₹4 L a year,₹2.6 L – ₹7.5 L a year,400000,260000,750000,122,https://tivrin.com/c/ai/pay/civil,2026-12-04
+Tech & Engineering,it-support,IT Support & Infrastructure,IN,All Cities,INR,year,₹4.2 L a year,₹3 L – ₹9 L a year,420000,300000,900000,116,https://tivrin.com/c/ai/pay/it-support,2026-12-04
+Tech & Engineering,software,Software Engineering,IN,Bengaluru,INR,year,₹17.5 L a year,₹7 L – ₹34 L a year,1750000,700000,3400000,100,https://tivrin.com/c/ai/pay/software,2026-12-04
+Tech & Engineering,software,Software Engineering,IN,Mumbai,INR,year,₹12 L a year,₹7 L – ₹19 L a year,1200000,700000,1900000,32,https://tivrin.com/c/ai/pay/software,2026-12-04
+Tech & Engineering,software,Software Engineering,IN,Hyderabad,INR,year,₹7 L a year,₹4.5 L – ₹21 L a year,700000,450000,2100000,48,https://tivrin.com/c/ai/pay/software,2026-12-04
+Tech & Engineering,software,Software Engineering,IN,Pune,INR,year,₹10 L a year,₹4.2 L – ₹22.5 L a year,1000000,420000,2250000,45,https://tivrin.com/c/ai/pay/software,2026-12-04
+Tech & Engineering,software,Software Engineering,IN,Gurugram,INR,year,₹20.4 L a year,₹12 L – ₹30 L a year,2040000,1200000,3000000,29,https://tivrin.com/c/ai/pay/software,2026-12-04
+Tech & Engineering,software,Software Engineering,IN,Chennai,INR,year,₹10 L a year,₹4.2 L – ₹17.6 L a year,1000000,420000,1760000,23,https://tivrin.com/c/ai/pay/software,2026-12-04
+AI & Data,data-science,"AI, Machine Learning & Data Science",IN,Bengaluru,INR,year,₹30 L a year,₹15 L – ₹40 L a year,3000000,1500000,4000000,47,https://tivrin.com/c/ai/pay/data-science,2026-12-04
+AI & Data,data-science,"AI, Machine Learning & Data Science",IN,Mumbai,INR,year,₹35 L a year,₹5.5 L – ₹55 L a year,3500000,550000,5500000,11,https://tivrin.com/c/ai/pay/data-science,2026-12-04
+AI & Data,data-science,"AI, Machine Learning & Data Science",IN,Hyderabad,INR,year,₹19 L a year,₹9.5 L – ₹29.5 L a year,1900000,950000,2950000,20,https://tivrin.com/c/ai/pay/data-science,2026-12-04
+AI & Data,data-science,"AI, Machine Learning & Data Science",IN,Pune,INR,year,₹16.5 L a year,₹4 L – ₹22.5 L a year,1650000,400000,2250000,23,https://tivrin.com/c/ai/pay/data-science,2026-12-04
+AI & Data,data-analytics,Data & Business Analytics,IN,Bengaluru,INR,year,₹9 L a year,₹4.2 L – ₹24 L a year,900000,420000,2400000,24,https://tivrin.com/c/ai/pay/data-analytics,2026-12-04
+AI & Data,data-analytics,Data & Business Analytics,IN,Mumbai,INR,year,₹9 L a year,₹8.5 L – ₹15 L a year,900000,850000,1500000,15,https://tivrin.com/c/ai/pay/data-analytics,2026-12-04
+AI & Data,data-analytics,Data & Business Analytics,IN,Hyderabad,INR,year,₹9 L a year,₹6.5 L – ₹22.3 L a year,900000,650000,2230000,15,https://tivrin.com/c/ai/pay/data-analytics,2026-12-04
+Tech & Engineering,devops,DevOps & Cloud Engineering,IN,Bengaluru,INR,year,₹12 L a year,₹7 L – ₹22.5 L a year,1200000,700000,2250000,23,https://tivrin.com/c/ai/pay/devops,2026-12-04
+Tech & Engineering,devops,DevOps & Cloud Engineering,IN,Hyderabad,INR,year,₹19.5 L a year,₹5.4 L – ₹21 L a year,1950000,540000,2100000,16,https://tivrin.com/c/ai/pay/devops,2026-12-04
+Product & Design,product,Product Management,IN,Bengaluru,INR,year,₹30 L a year,₹20 L – ₹40 L a year,3000000,2000000,4000000,18,https://tivrin.com/c/ai/pay/product,2026-12-04
+Finance & Consulting,finance,"Finance, Audit & Banking",IN,Mumbai,INR,year,₹6.5 L a year,₹3.2 L – ₹17.5 L a year,650000,320000,1750000,55,https://tivrin.com/c/ai/pay/finance,2026-12-04
+Finance & Consulting,finance,"Finance, Audit & Banking",IN,Bengaluru,INR,year,₹8 L a year,₹4.5 L – ₹20 L a year,800000,450000,2000000,63,https://tivrin.com/c/ai/pay/finance,2026-12-04
+Finance & Consulting,finance,"Finance, Audit & Banking",IN,Gurugram,INR,year,₹12.5 L a year,₹3.6 L – ₹20 L a year,1250000,360000,2000000,24,https://tivrin.com/c/ai/pay/finance,2026-12-04
+Finance & Consulting,finance,"Finance, Audit & Banking",IN,Delhi,INR,year,₹5.3 L a year,₹2.6 L – ₹18 L a year,530000,260000,1800000,30,https://tivrin.com/c/ai/pay/finance,2026-12-04
+Finance & Consulting,accounting,"Accounting, Financial Reporting & CA/CPA",IN,Mumbai,INR,year,₹5 L a year,₹3 L – ₹8 L a year,500000,300000,800000,25,https://tivrin.com/c/ai/pay/accounting,2026-12-04
+Finance & Consulting,accounting,"Accounting, Financial Reporting & CA/CPA",IN,Bengaluru,INR,year,₹5.5 L a year,₹2.8 L – ₹9 L a year,550000,280000,900000,23,https://tivrin.com/c/ai/pay/accounting,2026-12-04
+Finance & Consulting,accounting,"Accounting, Financial Reporting & CA/CPA",IN,Delhi,INR,year,₹6.5 L a year,₹5 L – ₹11 L a year,650000,500000,1100000,11,https://tivrin.com/c/ai/pay/accounting,2026-12-04
+Finance & Consulting,consulting,Management Consulting & Strategy,IN,Mumbai,INR,year,₹9 L a year,₹7.8 L – ₹21 L a year,900000,780000,2100000,17,https://tivrin.com/c/ai/pay/consulting,2026-12-04
+Finance & Consulting,consulting,Management Consulting & Strategy,IN,Bengaluru,INR,year,₹14 L a year,₹7.5 L – ₹26.7 L a year,1400000,750000,2670000,33,https://tivrin.com/c/ai/pay/consulting,2026-12-04

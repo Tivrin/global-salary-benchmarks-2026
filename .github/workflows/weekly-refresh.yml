@@ -1,0 +1,44 @@
+name: Weekly Salary Benchmarks Refresh
+
+on:
+  schedule:
+    # Runs every Monday at 07:00 UTC
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-salary-benchmarks-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh-dataset:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Refresh live employer-stated salary benchmarks from Tivrin MCP
+        run: node scripts/refresh_dataset.mjs
+
+      - name: Commit and push refreshed dataset
+        run: |
+          git config user.name "tivrin-bot"
+          git config user.email "team@tivrin.com"
+          if git diff --quiet README.md DATASET_CARD.md data/; then
+            echo "No benchmark changes detected."
+            exit 0
+          fi
+          COHORTS=$(node -e 'console.log(JSON.parse(require("fs").readFileSync("data/global_salary_benchmarks_2026.json","utf8")).total_cohorts)')
+          DATE_UTC=$(date -u +"%Y-%m-%d")
+          git add README.md DATASET_CARD.md data/
+          git commit -m "chore: refresh ${COHORTS} stated-salary benchmark cohorts (${DATE_UTC})"
+          git push
