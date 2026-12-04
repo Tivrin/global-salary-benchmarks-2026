@@ -42,7 +42,7 @@ Curated and updated automatically by [**Tivrin**](https://tivrin.com) (**600,000
 | [`DATASET_CARD.md`](DATASET_CARD.md) | Hugging Face Hub dataset card with YAML metadata & schema | — |
 | [`dataset-metadata.json`](dataset-metadata.json) | Kaggle Datasets CLI upload manifest | — |
 
-- **Last refreshed:** `Fri, 04 Dec 2026 06:58:49 UTC`
+- **Last refreshed:** `Fri, 04 Dec 2026 07:01:11 UTC`
 - **Aggregate employer-stated postings analyzed across national cohorts:** **4,906+**
 
 ---

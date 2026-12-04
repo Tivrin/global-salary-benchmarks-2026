@@ -1,6 +1,6 @@
 {
   "dataset": "Tivrin 2026 Verified Global Tech, AI & Finance Stated-Salary Benchmarks",
-  "updated_at": "2026-12-04T06:58:49.215Z",
+  "updated_at": "2026-12-04T07:01:11.202Z",
   "as_of_date": "2026-12-04",
   "source": "https://tivrin.com/mcp/public",
   "methodology": "Employer-stated full-time annual compensation extracted directly from live verified career-site job postings indexed by Tivrin. Capped at 3 postings per employer per cohort to prevent single-company skew. Zero PII, zero self-reported guesses.",
