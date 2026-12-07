@@ -1,11 +1,11 @@
 {
   "dataset": "Tivrin 2026 Verified Global Tech, AI & Finance Stated-Salary Benchmarks",
-  "updated_at": "2026-12-04T07:01:11.202Z",
-  "as_of_date": "2026-12-04",
+  "updated_at": "2026-12-07T20:30:24.463Z",
+  "as_of_date": "2026-12-07",
   "source": "https://tivrin.com/mcp/public",
   "methodology": "Employer-stated full-time annual compensation extracted directly from live verified career-site job postings indexed by Tivrin. Capped at 3 postings per employer per cohort to prevent single-company skew. Zero PII, zero self-reported guesses.",
   "license": "CC-BY-4.0",
-  "total_cohorts": 49,
+  "total_cohorts": 50,
   "benchmarks": [
     {
       "domain": "Tech & Engineering",
@@ -23,7 +23,7 @@
       "verified_postings": 21,
       "source_note": "Pay stated in USD on open full-time job posts in United States on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/us/jobs",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Tech & Engineering",
@@ -34,14 +34,14 @@
       "currency": "INR",
       "period": "year",
       "median_display": "₹9 L a year",
-      "p25_p75_display": "₹4.2 L – ₹22 L a year",
+      "p25_p75_display": "₹4.2 L – ₹21.5 L a year",
       "median_annual": 900000,
       "p25_annual": 420000,
-      "p75_annual": 2200000,
-      "verified_postings": 462,
+      "p75_annual": 2150000,
+      "verified_postings": 453,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/software",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "AI & Data",
@@ -59,7 +59,7 @@
       "verified_postings": 13,
       "source_note": "Pay stated in USD on open full-time job posts in United States on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/us/jobs",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "AI & Data",
@@ -70,14 +70,14 @@
       "currency": "INR",
       "period": "year",
       "median_display": "₹15 L a year",
-      "p25_p75_display": "₹7 L – ₹31.5 L a year",
+      "p25_p75_display": "₹7 L – ₹31 L a year",
       "median_annual": 1500000,
       "p25_annual": 700000,
-      "p75_annual": 3150000,
-      "verified_postings": 161,
+      "p75_annual": 3100000,
+      "verified_postings": 150,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/data-science",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "AI & Data",
@@ -87,15 +87,15 @@
       "city": "All Cities",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹8.3 L a year",
-      "p25_p75_display": "₹4 L – ₹14 L a year",
-      "median_annual": 830000,
+      "median_display": "₹8.5 L a year",
+      "p25_p75_display": "₹4 L – ₹15 L a year",
+      "median_annual": 850000,
       "p25_annual": 400000,
-      "p75_annual": 1400000,
-      "verified_postings": 121,
+      "p75_annual": 1500000,
+      "verified_postings": 122,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/data-analytics",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Tech & Engineering",
@@ -106,14 +106,14 @@
       "currency": "INR",
       "period": "year",
       "median_display": "₹13 L a year",
-      "p25_p75_display": "₹6 L – ₹21.8 L a year",
+      "p25_p75_display": "₹6 L – ₹22 L a year",
       "median_annual": 1300000,
       "p25_annual": 600000,
-      "p75_annual": 2180000,
-      "verified_postings": 80,
+      "p75_annual": 2200000,
+      "verified_postings": 75,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/devops",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Tech & Engineering",
@@ -123,15 +123,15 @@
       "city": "All Cities",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹7 L a year",
-      "p25_p75_display": "₹4.2 L – ₹12.5 L a year",
-      "median_annual": 700000,
-      "p25_annual": 420000,
-      "p75_annual": 1250000,
-      "verified_postings": 56,
+      "median_display": "₹8 L a year",
+      "p25_p75_display": "₹4.5 L – ₹20 L a year",
+      "median_annual": 800000,
+      "p25_annual": 450000,
+      "p75_annual": 2000000,
+      "verified_postings": 61,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/security",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Tech & Engineering",
@@ -141,15 +141,15 @@
       "city": "All Cities",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹8 L a year",
+      "median_display": "₹7.5 L a year",
       "p25_p75_display": "₹3.1 L – ₹15 L a year",
-      "median_annual": 800000,
+      "median_annual": 750000,
       "p25_annual": 310000,
       "p75_annual": 1500000,
-      "verified_postings": 89,
+      "verified_postings": 90,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/frontend",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Tech & Engineering",
@@ -159,15 +159,15 @@
       "city": "All Cities",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹8 L a year",
+      "median_display": "₹7.5 L a year",
       "p25_p75_display": "₹4 L – ₹13.5 L a year",
-      "median_annual": 800000,
+      "median_annual": 750000,
       "p25_annual": 400000,
       "p75_annual": 1350000,
       "verified_postings": 89,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/qa",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Product & Design",
@@ -178,14 +178,14 @@
       "currency": "INR",
       "period": "year",
       "median_display": "₹21.5 L a year",
-      "p25_p75_display": "₹12.5 L – ₹32.5 L a year",
+      "p25_p75_display": "₹12.5 L – ₹31.6 L a year",
       "median_annual": 2150000,
       "p25_annual": 1250000,
-      "p75_annual": 3250000,
-      "verified_postings": 55,
+      "p75_annual": 3160000,
+      "verified_postings": 54,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/product",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Product & Design",
@@ -195,15 +195,15 @@
       "city": "All Cities",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹8 L a year",
+      "median_display": "₹6.5 L a year",
       "p25_p75_display": "₹4.2 L – ₹12 L a year",
-      "median_annual": 800000,
+      "median_annual": 650000,
       "p25_annual": 420000,
       "p75_annual": 1200000,
-      "verified_postings": 58,
+      "verified_postings": 55,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/design",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Finance & Consulting",
@@ -213,15 +213,15 @@
       "city": "All Cities",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹4.2 L a year",
-      "p25_p75_display": "₹2.5 L – ₹12.5 L a year",
-      "median_annual": 420000,
+      "median_display": "₹4 L a year",
+      "p25_p75_display": "₹2.5 L – ₹12 L a year",
+      "median_annual": 400000,
       "p25_annual": 250000,
-      "p75_annual": 1250000,
-      "verified_postings": 335,
+      "p75_annual": 1200000,
+      "verified_postings": 326,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/finance",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Finance & Consulting",
@@ -232,14 +232,14 @@
       "currency": "INR",
       "period": "year",
       "median_display": "₹3.6 L a year",
-      "p25_p75_display": "₹2.3 L – ₹6 L a year",
+      "p25_p75_display": "₹2.3 L – ₹6.2 L a year",
       "median_annual": 360000,
       "p25_annual": 230000,
-      "p75_annual": 600000,
-      "verified_postings": 225,
+      "p75_annual": 620000,
+      "verified_postings": 226,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/accounting",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Finance & Consulting",
@@ -250,14 +250,14 @@
       "currency": "INR",
       "period": "year",
       "median_display": "₹8 L a year",
-      "p25_p75_display": "₹4 L – ₹19 L a year",
+      "p25_p75_display": "₹4 L – ₹17.5 L a year",
       "median_annual": 800000,
       "p25_annual": 400000,
-      "p75_annual": 1900000,
-      "verified_postings": 214,
+      "p75_annual": 1750000,
+      "verified_postings": 209,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/consulting",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Corporate",
@@ -267,15 +267,15 @@
       "city": "All Cities",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹5.8 L a year",
-      "p25_p75_display": "₹3.3 L – ₹11.5 L a year",
-      "median_annual": 580000,
-      "p25_annual": 330000,
-      "p75_annual": 1150000,
-      "verified_postings": 80,
+      "median_display": "₹5.7 L a year",
+      "p25_p75_display": "₹3.1 L – ₹12 L a year",
+      "median_annual": 570000,
+      "p25_annual": 310000,
+      "p75_annual": 1200000,
+      "verified_postings": 75,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/legal",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Business & GTM",
@@ -285,15 +285,15 @@
       "city": "All Cities",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹5 L a year",
-      "p25_p75_display": "₹2.8 L – ₹11 L a year",
-      "median_annual": 500000,
+      "median_display": "₹4.8 L a year",
+      "p25_p75_display": "₹2.8 L – ₹10.2 L a year",
+      "median_annual": 480000,
       "p25_annual": 280000,
-      "p75_annual": 1100000,
-      "verified_postings": 373,
+      "p75_annual": 1020000,
+      "verified_postings": 366,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/marketing",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Business & GTM",
@@ -303,15 +303,15 @@
       "city": "All Cities",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹3.9 L a year",
+      "median_display": "₹3.8 L a year",
       "p25_p75_display": "₹2.3 L – ₹9 L a year",
-      "median_annual": 390000,
+      "median_annual": 380000,
       "p25_annual": 230000,
       "p75_annual": 900000,
-      "verified_postings": 988,
+      "verified_postings": 987,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/sales",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Operations",
@@ -322,14 +322,14 @@
       "currency": "INR",
       "period": "year",
       "median_display": "₹3.3 L a year",
-      "p25_p75_display": "₹2.1 L – ₹7 L a year",
+      "p25_p75_display": "₹2.1 L – ₹6 L a year",
       "median_annual": 330000,
       "p25_annual": 210000,
-      "p75_annual": 700000,
-      "verified_postings": 394,
+      "p75_annual": 600000,
+      "verified_postings": 375,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/operations",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Operations",
@@ -339,15 +339,15 @@
       "city": "All Cities",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹4.5 L a year",
-      "p25_p75_display": "₹2.6 L – ₹9 L a year",
-      "median_annual": 450000,
-      "p25_annual": 260000,
+      "median_display": "₹4.3 L a year",
+      "p25_p75_display": "₹2.5 L – ₹9 L a year",
+      "median_annual": 430000,
+      "p25_annual": 250000,
       "p75_annual": 900000,
-      "verified_postings": 193,
+      "verified_postings": 189,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/supply-chain",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Business & GTM",
@@ -358,14 +358,14 @@
       "currency": "INR",
       "period": "year",
       "median_display": "₹4 L a year",
-      "p25_p75_display": "₹2.4 L – ₹6.8 L a year",
+      "p25_p75_display": "₹2.4 L – ₹7 L a year",
       "median_annual": 400000,
       "p25_annual": 240000,
-      "p75_annual": 680000,
-      "verified_postings": 331,
+      "p75_annual": 700000,
+      "verified_postings": 323,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/hr",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Core Engineering",
@@ -376,14 +376,14 @@
       "currency": "INR",
       "period": "year",
       "median_display": "₹4.5 L a year",
-      "p25_p75_display": "₹2.5 L – ₹9.6 L a year",
+      "p25_p75_display": "₹2.5 L – ₹9 L a year",
       "median_annual": 450000,
       "p25_annual": 250000,
-      "p75_annual": 960000,
+      "p75_annual": 900000,
       "verified_postings": 198,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/mechanical",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Core Engineering",
@@ -398,10 +398,10 @@
       "median_annual": 450000,
       "p25_annual": 300000,
       "p75_annual": 1200000,
-      "verified_postings": 132,
+      "verified_postings": 135,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/electrical",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Core Engineering",
@@ -412,14 +412,14 @@
       "currency": "INR",
       "period": "year",
       "median_display": "₹4 L a year",
-      "p25_p75_display": "₹2.6 L – ₹7.5 L a year",
+      "p25_p75_display": "₹2.7 L – ₹7.5 L a year",
       "median_annual": 400000,
-      "p25_annual": 260000,
+      "p25_annual": 270000,
       "p75_annual": 750000,
-      "verified_postings": 122,
+      "verified_postings": 124,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/civil",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Tech & Engineering",
@@ -429,15 +429,15 @@
       "city": "All Cities",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹4.2 L a year",
-      "p25_p75_display": "₹3 L – ₹9 L a year",
-      "median_annual": 420000,
-      "p25_annual": 300000,
-      "p75_annual": 900000,
-      "verified_postings": 116,
+      "median_display": "₹4 L a year",
+      "p25_p75_display": "₹2.8 L – ₹8.7 L a year",
+      "median_annual": 400000,
+      "p25_annual": 280000,
+      "p75_annual": 870000,
+      "verified_postings": 115,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/it-support",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Tech & Engineering",
@@ -447,15 +447,15 @@
       "city": "Bengaluru",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹17.5 L a year",
+      "median_display": "₹17.6 L a year",
       "p25_p75_display": "₹7 L – ₹34 L a year",
-      "median_annual": 1750000,
+      "median_annual": 1760000,
       "p25_annual": 700000,
       "p75_annual": 3400000,
-      "verified_postings": 100,
+      "verified_postings": 94,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/software",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Tech & Engineering",
@@ -465,15 +465,15 @@
       "city": "Mumbai",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹12 L a year",
-      "p25_p75_display": "₹7 L – ₹19 L a year",
-      "median_annual": 1200000,
-      "p25_annual": 700000,
-      "p75_annual": 1900000,
+      "median_display": "₹11 L a year",
+      "p25_p75_display": "₹6 L – ₹18 L a year",
+      "median_annual": 1100000,
+      "p25_annual": 600000,
+      "p75_annual": 1800000,
       "verified_postings": 32,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/software",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Tech & Engineering",
@@ -484,14 +484,14 @@
       "currency": "INR",
       "period": "year",
       "median_display": "₹7 L a year",
-      "p25_p75_display": "₹4.5 L – ₹21 L a year",
+      "p25_p75_display": "₹4.5 L – ₹22.5 L a year",
       "median_annual": 700000,
       "p25_annual": 450000,
-      "p75_annual": 2100000,
-      "verified_postings": 48,
+      "p75_annual": 2250000,
+      "verified_postings": 49,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/software",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Tech & Engineering",
@@ -501,15 +501,15 @@
       "city": "Pune",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹10 L a year",
-      "p25_p75_display": "₹4.2 L – ₹22.5 L a year",
-      "median_annual": 1000000,
-      "p25_annual": 420000,
+      "median_display": "₹9 L a year",
+      "p25_p75_display": "₹4.1 L – ₹22.5 L a year",
+      "median_annual": 900000,
+      "p25_annual": 410000,
       "p75_annual": 2250000,
-      "verified_postings": 45,
+      "verified_postings": 43,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/software",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Tech & Engineering",
@@ -520,14 +520,14 @@
       "currency": "INR",
       "period": "year",
       "median_display": "₹20.4 L a year",
-      "p25_p75_display": "₹12 L – ₹30 L a year",
+      "p25_p75_display": "₹11 L – ₹30 L a year",
       "median_annual": 2040000,
-      "p25_annual": 1200000,
+      "p25_annual": 1100000,
       "p75_annual": 3000000,
-      "verified_postings": 29,
+      "verified_postings": 30,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/software",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Tech & Engineering",
@@ -545,7 +545,7 @@
       "verified_postings": 23,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/software",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "AI & Data",
@@ -555,15 +555,15 @@
       "city": "Bengaluru",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹30 L a year",
-      "p25_p75_display": "₹15 L – ₹40 L a year",
-      "median_annual": 3000000,
+      "median_display": "₹25 L a year",
+      "p25_p75_display": "₹15 L – ₹35 L a year",
+      "median_annual": 2500000,
       "p25_annual": 1500000,
-      "p75_annual": 4000000,
-      "verified_postings": 47,
+      "p75_annual": 3500000,
+      "verified_postings": 41,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/data-science",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "AI & Data",
@@ -581,7 +581,7 @@
       "verified_postings": 11,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/data-science",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "AI & Data",
@@ -591,15 +591,15 @@
       "city": "Hyderabad",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹19 L a year",
-      "p25_p75_display": "₹9.5 L – ₹29.5 L a year",
-      "median_annual": 1900000,
-      "p25_annual": 950000,
-      "p75_annual": 2950000,
-      "verified_postings": 20,
+      "median_display": "₹22 L a year",
+      "p25_p75_display": "₹10.5 L – ₹30 L a year",
+      "median_annual": 2200000,
+      "p25_annual": 1050000,
+      "p75_annual": 3000000,
+      "verified_postings": 18,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/data-science",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "AI & Data",
@@ -614,10 +614,10 @@
       "median_annual": 1650000,
       "p25_annual": 400000,
       "p75_annual": 2250000,
-      "verified_postings": 23,
+      "verified_postings": 22,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/data-science",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "AI & Data",
@@ -635,7 +635,7 @@
       "verified_postings": 24,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/data-analytics",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "AI & Data",
@@ -645,15 +645,15 @@
       "city": "Mumbai",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹9 L a year",
+      "median_display": "₹10 L a year",
       "p25_p75_display": "₹8.5 L – ₹15 L a year",
-      "median_annual": 900000,
+      "median_annual": 1000000,
       "p25_annual": 850000,
       "p75_annual": 1500000,
       "verified_postings": 15,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/data-analytics",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "AI & Data",
@@ -671,7 +671,7 @@
       "verified_postings": 15,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/data-analytics",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Tech & Engineering",
@@ -681,15 +681,15 @@
       "city": "Bengaluru",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹12 L a year",
-      "p25_p75_display": "₹7 L – ₹22.5 L a year",
-      "median_annual": 1200000,
-      "p25_annual": 700000,
-      "p75_annual": 2250000,
-      "verified_postings": 23,
+      "median_display": "₹13 L a year",
+      "p25_p75_display": "₹5.4 L – ₹23.5 L a year",
+      "median_annual": 1300000,
+      "p25_annual": 540000,
+      "p75_annual": 2350000,
+      "verified_postings": 22,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/devops",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Tech & Engineering",
@@ -700,14 +700,14 @@
       "currency": "INR",
       "period": "year",
       "median_display": "₹19.5 L a year",
-      "p25_p75_display": "₹5.4 L – ₹21 L a year",
+      "p25_p75_display": "₹5.4 L – ₹21.8 L a year",
       "median_annual": 1950000,
       "p25_annual": 540000,
-      "p75_annual": 2100000,
-      "verified_postings": 16,
+      "p75_annual": 2180000,
+      "verified_postings": 15,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/devops",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Product & Design",
@@ -717,15 +717,33 @@
       "city": "Bengaluru",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹30 L a year",
-      "p25_p75_display": "₹20 L – ₹40 L a year",
-      "median_annual": 3000000,
-      "p25_annual": 2000000,
+      "median_display": "₹31.6 L a year",
+      "p25_p75_display": "₹27.5 L – ₹40 L a year",
+      "median_annual": 3160000,
+      "p25_annual": 2750000,
       "p75_annual": 4000000,
-      "verified_postings": 18,
+      "verified_postings": 16,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/product",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "domain": "Product & Design",
+      "field_id": "product",
+      "role_label": "Product Management",
+      "country": "IN",
+      "city": "Mumbai",
+      "currency": "INR",
+      "period": "year",
+      "median_display": "₹21.5 L a year",
+      "p25_p75_display": "₹16.5 L – ₹25 L a year",
+      "median_annual": 2150000,
+      "p25_annual": 1650000,
+      "p75_annual": 2500000,
+      "verified_postings": 10,
+      "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
+      "citation_url": "https://tivrin.com/c/ai/pay/product",
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Finance & Consulting",
@@ -735,15 +753,15 @@
       "city": "Mumbai",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹6.5 L a year",
+      "median_display": "₹7.3 L a year",
       "p25_p75_display": "₹3.2 L – ₹17.5 L a year",
-      "median_annual": 650000,
+      "median_annual": 730000,
       "p25_annual": 320000,
       "p75_annual": 1750000,
-      "verified_postings": 55,
+      "verified_postings": 56,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/finance",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Finance & Consulting",
@@ -753,15 +771,15 @@
       "city": "Bengaluru",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹8 L a year",
-      "p25_p75_display": "₹4.5 L – ₹20 L a year",
-      "median_annual": 800000,
-      "p25_annual": 450000,
+      "median_display": "₹8.5 L a year",
+      "p25_p75_display": "₹4.2 L – ₹20 L a year",
+      "median_annual": 850000,
+      "p25_annual": 420000,
       "p75_annual": 2000000,
-      "verified_postings": 63,
+      "verified_postings": 57,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/finance",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Finance & Consulting",
@@ -772,14 +790,14 @@
       "currency": "INR",
       "period": "year",
       "median_display": "₹12.5 L a year",
-      "p25_p75_display": "₹3.6 L – ₹20 L a year",
+      "p25_p75_display": "₹3.6 L – ₹24 L a year",
       "median_annual": 1250000,
       "p25_annual": 360000,
-      "p75_annual": 2000000,
-      "verified_postings": 24,
+      "p75_annual": 2400000,
+      "verified_postings": 23,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/finance",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Finance & Consulting",
@@ -794,10 +812,10 @@
       "median_annual": 530000,
       "p25_annual": 260000,
       "p75_annual": 1800000,
-      "verified_postings": 30,
+      "verified_postings": 34,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/finance",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Finance & Consulting",
@@ -807,15 +825,15 @@
       "city": "Mumbai",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹5 L a year",
-      "p25_p75_display": "₹3 L – ₹8 L a year",
-      "median_annual": 500000,
-      "p25_annual": 300000,
-      "p75_annual": 800000,
-      "verified_postings": 25,
+      "median_display": "₹5.3 L a year",
+      "p25_p75_display": "₹3.3 L – ₹9 L a year",
+      "median_annual": 530000,
+      "p25_annual": 330000,
+      "p75_annual": 900000,
+      "verified_postings": 23,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/accounting",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Finance & Consulting",
@@ -826,14 +844,14 @@
       "currency": "INR",
       "period": "year",
       "median_display": "₹5.5 L a year",
-      "p25_p75_display": "₹2.8 L – ₹9 L a year",
+      "p25_p75_display": "₹3.3 L – ₹9 L a year",
       "median_annual": 550000,
-      "p25_annual": 280000,
+      "p25_annual": 330000,
       "p75_annual": 900000,
       "verified_postings": 23,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/accounting",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Finance & Consulting",
@@ -843,15 +861,15 @@
       "city": "Delhi",
       "currency": "INR",
       "period": "year",
-      "median_display": "₹6.5 L a year",
-      "p25_p75_display": "₹5 L – ₹11 L a year",
-      "median_annual": 650000,
-      "p25_annual": 500000,
+      "median_display": "₹7 L a year",
+      "p25_p75_display": "₹3.6 L – ₹11 L a year",
+      "median_annual": 700000,
+      "p25_annual": 360000,
       "p75_annual": 1100000,
-      "verified_postings": 11,
+      "verified_postings": 10,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/accounting",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Finance & Consulting",
@@ -862,14 +880,14 @@
       "currency": "INR",
       "period": "year",
       "median_display": "₹9 L a year",
-      "p25_p75_display": "₹7.8 L – ₹21 L a year",
+      "p25_p75_display": "₹7.8 L – ₹20 L a year",
       "median_annual": 900000,
       "p25_annual": 780000,
-      "p75_annual": 2100000,
-      "verified_postings": 17,
+      "p75_annual": 2000000,
+      "verified_postings": 13,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/consulting",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     },
     {
       "domain": "Finance & Consulting",
@@ -880,14 +898,14 @@
       "currency": "INR",
       "period": "year",
       "median_display": "₹14 L a year",
-      "p25_p75_display": "₹7.5 L – ₹26.7 L a year",
+      "p25_p75_display": "₹7.8 L – ₹26.7 L a year",
       "median_annual": 1400000,
-      "p25_annual": 750000,
+      "p25_annual": 780000,
       "p75_annual": 2670000,
-      "verified_postings": 33,
+      "verified_postings": 31,
       "source_note": "Pay stated on open full-time job posts on Tivrin, at most 3 posts per employer.",
       "citation_url": "https://tivrin.com/c/ai/pay/consulting",
-      "as_of_date": "2026-12-04"
+      "as_of_date": "2026-12-07"
     }
   ]
 }

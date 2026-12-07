@@ -29,9 +29,9 @@ This open dataset provides **weekly-updated, employer-stated annual compensation
 
 All figures are computed directly from live open full-time job postings on official employer career portals indexed by [**Tivrin**](https://tivrin.com) (**600,000+ open opportunities across 33,000+ employers**) via the public Model Context Protocol endpoint (`https://tivrin.com/mcp/public`).
 
-- **Last Refreshed:** `2026-12-04`
-- **Role × Market/City Benchmark Cohorts:** 49
-- **Experience-Band Progression Rows:** 59
+- **Last Refreshed:** `2026-12-07`
+- **Role × Market/City Benchmark Cohorts:** 50
+- **Experience-Band Progression Rows:** 27
 - **Privacy:** 100% aggregated statistics — **zero PII**, zero individual records.
 - **Anti-Skew Control:** Capped at a maximum of 3 open postings per employer per cohort.
 

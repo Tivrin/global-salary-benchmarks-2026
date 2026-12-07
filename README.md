@@ -22,8 +22,8 @@ Curated and updated automatically by [**Tivrin**](https://tivrin.com) (**600,000
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Benchmark_Cohorts-49-2563eb?style=flat-square" alt="Benchmark Cohorts" />
-  <img src="https://img.shields.io/badge/Experience_Band_Rows-59-16a34a?style=flat-square" alt="Experience Band Rows" />
+  <img src="https://img.shields.io/badge/Benchmark_Cohorts-50-2563eb?style=flat-square" alt="Benchmark Cohorts" />
+  <img src="https://img.shields.io/badge/Experience_Band_Rows-27-16a34a?style=flat-square" alt="Experience Band Rows" />
   <img src="https://img.shields.io/badge/Formats-CSV_%7C_JSON-111111?style=flat-square" alt="CSV and JSON" />
 </p>
 
@@ -35,15 +35,15 @@ Curated and updated automatically by [**Tivrin**](https://tivrin.com) (**600,000
 
 | File | Description | Rows |
 | :--- | :--- | :---: |
-| [`data/global_salary_benchmarks_2026.csv`](data/global_salary_benchmarks_2026.csv) | Role × Market & City stated-pay medians, 25th–75th percentiles (P25–P75), currencies, and sample sizes | **49** |
-| [`data/global_salary_benchmarks_2026.json`](data/global_salary_benchmarks_2026.json) | Machine-readable JSON version with full methodology metadata | **49** |
-| [`data/experience_band_salaries_2026.csv`](data/experience_band_salaries_2026.csv) | Experience-level pay progression (`fresher`, `1-3`, `3-7`, `7+`, `overall`) across core fields | **59** |
-| [`data/experience_band_salaries_2026.json`](data/experience_band_salaries_2026.json) | Machine-readable JSON experience progression benchmarks | **59** |
+| [`data/global_salary_benchmarks_2026.csv`](data/global_salary_benchmarks_2026.csv) | Role × Market & City stated-pay medians, 25th–75th percentiles (P25–P75), currencies, and sample sizes | **50** |
+| [`data/global_salary_benchmarks_2026.json`](data/global_salary_benchmarks_2026.json) | Machine-readable JSON version with full methodology metadata | **50** |
+| [`data/experience_band_salaries_2026.csv`](data/experience_band_salaries_2026.csv) | Experience-level pay progression (`fresher`, `1-3`, `3-7`, `7+`, `overall`) across core fields | **27** |
+| [`data/experience_band_salaries_2026.json`](data/experience_band_salaries_2026.json) | Machine-readable JSON experience progression benchmarks | **27** |
 | [`DATASET_CARD.md`](DATASET_CARD.md) | Hugging Face Hub dataset card with YAML metadata & schema | — |
 | [`dataset-metadata.json`](dataset-metadata.json) | Kaggle Datasets CLI upload manifest | — |
 
-- **Last refreshed:** `Fri, 04 Dec 2026 07:01:11 UTC`
-- **Aggregate employer-stated postings analyzed across national cohorts:** **4,906+**
+- **Last refreshed:** `Mon, 07 Dec 2026 20:30:24 UTC`
+- **Aggregate employer-stated postings analyzed across national cohorts:** **4,831+**
 
 ---
 
@@ -60,28 +60,28 @@ Curated and updated automatically by [**Tivrin**](https://tivrin.com) (**600,000
 
 | Role | Domain | Market | Median | P25 – P75 | Postings | Live Benchmark |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Software Engineering** | Tech & Engineering | IN | **₹9 L a year** | ₹4.2 L – ₹22 L a year | 462 | [Live Guide →](https://tivrin.com/c/ai/pay/software) |
-| **AI, Machine Learning & Data Science** | AI & Data | IN | **₹15 L a year** | ₹7 L – ₹31.5 L a year | 161 | [Live Guide →](https://tivrin.com/c/ai/pay/data-science) |
-| **Data & Business Analytics** | AI & Data | IN | **₹8.3 L a year** | ₹4 L – ₹14 L a year | 121 | [Live Guide →](https://tivrin.com/c/ai/pay/data-analytics) |
-| **DevOps & Cloud Engineering** | Tech & Engineering | IN | **₹13 L a year** | ₹6 L – ₹21.8 L a year | 80 | [Live Guide →](https://tivrin.com/c/ai/pay/devops) |
-| **Cybersecurity Engineering** | Tech & Engineering | IN | **₹7 L a year** | ₹4.2 L – ₹12.5 L a year | 56 | [Live Guide →](https://tivrin.com/c/ai/pay/security) |
-| **Frontend & Mobile Engineering** | Tech & Engineering | IN | **₹8 L a year** | ₹3.1 L – ₹15 L a year | 89 | [Live Guide →](https://tivrin.com/c/ai/pay/frontend) |
-| **QA & Test Engineering** | Tech & Engineering | IN | **₹8 L a year** | ₹4 L – ₹13.5 L a year | 89 | [Live Guide →](https://tivrin.com/c/ai/pay/qa) |
-| **Product Management** | Product & Design | IN | **₹21.5 L a year** | ₹12.5 L – ₹32.5 L a year | 55 | [Live Guide →](https://tivrin.com/c/ai/pay/product) |
-| **UI/UX & Product Design** | Product & Design | IN | **₹8 L a year** | ₹4.2 L – ₹12 L a year | 58 | [Live Guide →](https://tivrin.com/c/ai/pay/design) |
-| **Finance, Audit & Banking** | Finance & Consulting | IN | **₹4.2 L a year** | ₹2.5 L – ₹12.5 L a year | 335 | [Live Guide →](https://tivrin.com/c/ai/pay/finance) |
-| **Accounting, Financial Reporting & CA/CPA** | Finance & Consulting | IN | **₹3.6 L a year** | ₹2.3 L – ₹6 L a year | 225 | [Live Guide →](https://tivrin.com/c/ai/pay/accounting) |
-| **Management Consulting & Strategy** | Finance & Consulting | IN | **₹8 L a year** | ₹4 L – ₹19 L a year | 214 | [Live Guide →](https://tivrin.com/c/ai/pay/consulting) |
-| **Legal & Compliance** | Corporate | IN | **₹5.8 L a year** | ₹3.3 L – ₹11.5 L a year | 80 | [Live Guide →](https://tivrin.com/c/ai/pay/legal) |
-| **Marketing & Growth** | Business & GTM | IN | **₹5 L a year** | ₹2.8 L – ₹11 L a year | 373 | [Live Guide →](https://tivrin.com/c/ai/pay/marketing) |
-| **Enterprise & B2B Sales** | Business & GTM | IN | **₹3.9 L a year** | ₹2.3 L – ₹9 L a year | 988 | [Live Guide →](https://tivrin.com/c/ai/pay/sales) |
-| **Operations & Program Management** | Operations | IN | **₹3.3 L a year** | ₹2.1 L – ₹7 L a year | 394 | [Live Guide →](https://tivrin.com/c/ai/pay/operations) |
-| **Supply Chain & Logistics** | Operations | IN | **₹4.5 L a year** | ₹2.6 L – ₹9 L a year | 193 | [Live Guide →](https://tivrin.com/c/ai/pay/supply-chain) |
-| **Human Resources & Talent Acquisition** | Business & GTM | IN | **₹4 L a year** | ₹2.4 L – ₹6.8 L a year | 331 | [Live Guide →](https://tivrin.com/c/ai/pay/hr) |
-| **Mechanical & Production Engineering** | Core Engineering | IN | **₹4.5 L a year** | ₹2.5 L – ₹9.6 L a year | 198 | [Live Guide →](https://tivrin.com/c/ai/pay/mechanical) |
-| **Electrical & Electronics Engineering** | Core Engineering | IN | **₹4.5 L a year** | ₹3 L – ₹12 L a year | 132 | [Live Guide →](https://tivrin.com/c/ai/pay/electrical) |
-| **Civil & Construction Engineering** | Core Engineering | IN | **₹4 L a year** | ₹2.6 L – ₹7.5 L a year | 122 | [Live Guide →](https://tivrin.com/c/ai/pay/civil) |
-| **IT Support & Infrastructure** | Tech & Engineering | IN | **₹4.2 L a year** | ₹3 L – ₹9 L a year | 116 | [Live Guide →](https://tivrin.com/c/ai/pay/it-support) |
+| **Software Engineering** | Tech & Engineering | IN | **₹9 L a year** | ₹4.2 L – ₹21.5 L a year | 453 | [Live Guide →](https://tivrin.com/c/ai/pay/software) |
+| **AI, Machine Learning & Data Science** | AI & Data | IN | **₹15 L a year** | ₹7 L – ₹31 L a year | 150 | [Live Guide →](https://tivrin.com/c/ai/pay/data-science) |
+| **Data & Business Analytics** | AI & Data | IN | **₹8.5 L a year** | ₹4 L – ₹15 L a year | 122 | [Live Guide →](https://tivrin.com/c/ai/pay/data-analytics) |
+| **DevOps & Cloud Engineering** | Tech & Engineering | IN | **₹13 L a year** | ₹6 L – ₹22 L a year | 75 | [Live Guide →](https://tivrin.com/c/ai/pay/devops) |
+| **Cybersecurity Engineering** | Tech & Engineering | IN | **₹8 L a year** | ₹4.5 L – ₹20 L a year | 61 | [Live Guide →](https://tivrin.com/c/ai/pay/security) |
+| **Frontend & Mobile Engineering** | Tech & Engineering | IN | **₹7.5 L a year** | ₹3.1 L – ₹15 L a year | 90 | [Live Guide →](https://tivrin.com/c/ai/pay/frontend) |
+| **QA & Test Engineering** | Tech & Engineering | IN | **₹7.5 L a year** | ₹4 L – ₹13.5 L a year | 89 | [Live Guide →](https://tivrin.com/c/ai/pay/qa) |
+| **Product Management** | Product & Design | IN | **₹21.5 L a year** | ₹12.5 L – ₹31.6 L a year | 54 | [Live Guide →](https://tivrin.com/c/ai/pay/product) |
+| **UI/UX & Product Design** | Product & Design | IN | **₹6.5 L a year** | ₹4.2 L – ₹12 L a year | 55 | [Live Guide →](https://tivrin.com/c/ai/pay/design) |
+| **Finance, Audit & Banking** | Finance & Consulting | IN | **₹4 L a year** | ₹2.5 L – ₹12 L a year | 326 | [Live Guide →](https://tivrin.com/c/ai/pay/finance) |
+| **Accounting, Financial Reporting & CA/CPA** | Finance & Consulting | IN | **₹3.6 L a year** | ₹2.3 L – ₹6.2 L a year | 226 | [Live Guide →](https://tivrin.com/c/ai/pay/accounting) |
+| **Management Consulting & Strategy** | Finance & Consulting | IN | **₹8 L a year** | ₹4 L – ₹17.5 L a year | 209 | [Live Guide →](https://tivrin.com/c/ai/pay/consulting) |
+| **Legal & Compliance** | Corporate | IN | **₹5.7 L a year** | ₹3.1 L – ₹12 L a year | 75 | [Live Guide →](https://tivrin.com/c/ai/pay/legal) |
+| **Marketing & Growth** | Business & GTM | IN | **₹4.8 L a year** | ₹2.8 L – ₹10.2 L a year | 366 | [Live Guide →](https://tivrin.com/c/ai/pay/marketing) |
+| **Enterprise & B2B Sales** | Business & GTM | IN | **₹3.8 L a year** | ₹2.3 L – ₹9 L a year | 987 | [Live Guide →](https://tivrin.com/c/ai/pay/sales) |
+| **Operations & Program Management** | Operations | IN | **₹3.3 L a year** | ₹2.1 L – ₹6 L a year | 375 | [Live Guide →](https://tivrin.com/c/ai/pay/operations) |
+| **Supply Chain & Logistics** | Operations | IN | **₹4.3 L a year** | ₹2.5 L – ₹9 L a year | 189 | [Live Guide →](https://tivrin.com/c/ai/pay/supply-chain) |
+| **Human Resources & Talent Acquisition** | Business & GTM | IN | **₹4 L a year** | ₹2.4 L – ₹7 L a year | 323 | [Live Guide →](https://tivrin.com/c/ai/pay/hr) |
+| **Mechanical & Production Engineering** | Core Engineering | IN | **₹4.5 L a year** | ₹2.5 L – ₹9 L a year | 198 | [Live Guide →](https://tivrin.com/c/ai/pay/mechanical) |
+| **Electrical & Electronics Engineering** | Core Engineering | IN | **₹4.5 L a year** | ₹3 L – ₹12 L a year | 135 | [Live Guide →](https://tivrin.com/c/ai/pay/electrical) |
+| **Civil & Construction Engineering** | Core Engineering | IN | **₹4 L a year** | ₹2.7 L – ₹7.5 L a year | 124 | [Live Guide →](https://tivrin.com/c/ai/pay/civil) |
+| **IT Support & Infrastructure** | Tech & Engineering | IN | **₹4 L a year** | ₹2.8 L – ₹8.7 L a year | 115 | [Live Guide →](https://tivrin.com/c/ai/pay/it-support) |
 
 ---
 
@@ -101,31 +101,31 @@ Curated and updated automatically by [**Tivrin**](https://tivrin.com) (**600,000
 
 | Role | City | Median | P25 – P75 | Postings |
 | :--- | :--- | :---: | :---: | :---: |
-| **Software Engineering** | Bengaluru | **₹17.5 L a year** | ₹7 L – ₹34 L a year | 100 |
-| **Finance, Audit & Banking** | Bengaluru | **₹8 L a year** | ₹4.5 L – ₹20 L a year | 63 |
-| **Finance, Audit & Banking** | Mumbai | **₹6.5 L a year** | ₹3.2 L – ₹17.5 L a year | 55 |
-| **Software Engineering** | Hyderabad | **₹7 L a year** | ₹4.5 L – ₹21 L a year | 48 |
-| **AI, Machine Learning & Data Science** | Bengaluru | **₹30 L a year** | ₹15 L – ₹40 L a year | 47 |
-| **Software Engineering** | Pune | **₹10 L a year** | ₹4.2 L – ₹22.5 L a year | 45 |
-| **Management Consulting & Strategy** | Bengaluru | **₹14 L a year** | ₹7.5 L – ₹26.7 L a year | 33 |
-| **Software Engineering** | Mumbai | **₹12 L a year** | ₹7 L – ₹19 L a year | 32 |
-| **Finance, Audit & Banking** | Delhi | **₹5.3 L a year** | ₹2.6 L – ₹18 L a year | 30 |
-| **Software Engineering** | Gurugram | **₹20.4 L a year** | ₹12 L – ₹30 L a year | 29 |
-| **Accounting, Financial Reporting & CA/CPA** | Mumbai | **₹5 L a year** | ₹3 L – ₹8 L a year | 25 |
+| **Software Engineering** | Bengaluru | **₹17.6 L a year** | ₹7 L – ₹34 L a year | 94 |
+| **Finance, Audit & Banking** | Bengaluru | **₹8.5 L a year** | ₹4.2 L – ₹20 L a year | 57 |
+| **Finance, Audit & Banking** | Mumbai | **₹7.3 L a year** | ₹3.2 L – ₹17.5 L a year | 56 |
+| **Software Engineering** | Hyderabad | **₹7 L a year** | ₹4.5 L – ₹22.5 L a year | 49 |
+| **Software Engineering** | Pune | **₹9 L a year** | ₹4.1 L – ₹22.5 L a year | 43 |
+| **AI, Machine Learning & Data Science** | Bengaluru | **₹25 L a year** | ₹15 L – ₹35 L a year | 41 |
+| **Finance, Audit & Banking** | Delhi | **₹5.3 L a year** | ₹2.6 L – ₹18 L a year | 34 |
+| **Software Engineering** | Mumbai | **₹11 L a year** | ₹6 L – ₹18 L a year | 32 |
+| **Management Consulting & Strategy** | Bengaluru | **₹14 L a year** | ₹7.8 L – ₹26.7 L a year | 31 |
+| **Software Engineering** | Gurugram | **₹20.4 L a year** | ₹11 L – ₹30 L a year | 30 |
 | **Data & Business Analytics** | Bengaluru | **₹9 L a year** | ₹4.2 L – ₹24 L a year | 24 |
-| **Finance, Audit & Banking** | Gurugram | **₹12.5 L a year** | ₹3.6 L – ₹20 L a year | 24 |
 | **Software Engineering** | Chennai | **₹10 L a year** | ₹4.2 L – ₹17.6 L a year | 23 |
-| **AI, Machine Learning & Data Science** | Pune | **₹16.5 L a year** | ₹4 L – ₹22.5 L a year | 23 |
-| **DevOps & Cloud Engineering** | Bengaluru | **₹12 L a year** | ₹7 L – ₹22.5 L a year | 23 |
-| **Accounting, Financial Reporting & CA/CPA** | Bengaluru | **₹5.5 L a year** | ₹2.8 L – ₹9 L a year | 23 |
-| **AI, Machine Learning & Data Science** | Hyderabad | **₹19 L a year** | ₹9.5 L – ₹29.5 L a year | 20 |
-| **Product Management** | Bengaluru | **₹30 L a year** | ₹20 L – ₹40 L a year | 18 |
-| **Management Consulting & Strategy** | Mumbai | **₹9 L a year** | ₹7.8 L – ₹21 L a year | 17 |
-| **DevOps & Cloud Engineering** | Hyderabad | **₹19.5 L a year** | ₹5.4 L – ₹21 L a year | 16 |
-| **Data & Business Analytics** | Mumbai | **₹9 L a year** | ₹8.5 L – ₹15 L a year | 15 |
+| **Finance, Audit & Banking** | Gurugram | **₹12.5 L a year** | ₹3.6 L – ₹24 L a year | 23 |
+| **Accounting, Financial Reporting & CA/CPA** | Mumbai | **₹5.3 L a year** | ₹3.3 L – ₹9 L a year | 23 |
+| **Accounting, Financial Reporting & CA/CPA** | Bengaluru | **₹5.5 L a year** | ₹3.3 L – ₹9 L a year | 23 |
+| **AI, Machine Learning & Data Science** | Pune | **₹16.5 L a year** | ₹4 L – ₹22.5 L a year | 22 |
+| **DevOps & Cloud Engineering** | Bengaluru | **₹13 L a year** | ₹5.4 L – ₹23.5 L a year | 22 |
+| **AI, Machine Learning & Data Science** | Hyderabad | **₹22 L a year** | ₹10.5 L – ₹30 L a year | 18 |
+| **Product Management** | Bengaluru | **₹31.6 L a year** | ₹27.5 L – ₹40 L a year | 16 |
+| **Data & Business Analytics** | Mumbai | **₹10 L a year** | ₹8.5 L – ₹15 L a year | 15 |
 | **Data & Business Analytics** | Hyderabad | **₹9 L a year** | ₹6.5 L – ₹22.3 L a year | 15 |
+| **DevOps & Cloud Engineering** | Hyderabad | **₹19.5 L a year** | ₹5.4 L – ₹21.8 L a year | 15 |
+| **Management Consulting & Strategy** | Mumbai | **₹9 L a year** | ₹7.8 L – ₹20 L a year | 13 |
 | **AI, Machine Learning & Data Science** | Mumbai | **₹35 L a year** | ₹5.5 L – ₹55 L a year | 11 |
-| **Accounting, Financial Reporting & CA/CPA** | Delhi | **₹6.5 L a year** | ₹5 L – ₹11 L a year | 11 |
+| **Product Management** | Mumbai | **₹21.5 L a year** | ₹16.5 L – ₹25 L a year | 10 |
 
 ---
 
