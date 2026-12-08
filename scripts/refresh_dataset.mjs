@@ -444,12 +444,12 @@ async function main() {
 
 **Open, weekly-refreshed compensation dataset built strictly from live employer-stated pay on verified company career portals.**
 
-Curated and updated automatically by [**Tivrin**](https://tivrin.com) (**600,000+ open opportunities across 33,000+ employers**) via the live public MCP server (\`https://tivrin.com/mcp/public\`). Zero PII, zero self-reported survey distortion, balanced at most 3 postings per employer per cohort.
+Curated and updated automatically by [**Tivrin**](https://tivrin.com) (**465,000+ open roles across 34,000+ employers in 21+ global markets**) via the live public MCP server ([\`https://tivrin.com/mcp/public\`](https://tivrin.com/mcp/public)). Zero PII, zero self-reported survey distortion, balanced at most 3 postings per employer per cohort.
 
 <p>
   <a href="https://tivrin.com/tools/salary-calculator"><img src="https://img.shields.io/badge/Salary_Calculator-tivrin.com-111111?style=for-the-badge&logo=safari&logoColor=FACC15" alt="Tivrin Salary Calculator" /></a>
   <a href="https://github.com/tivrin/tivrin-mcp-server"><img src="https://img.shields.io/badge/Live_MCP_API-Zero_Sign--In-111111?style=for-the-badge&logo=anthropic&logoColor=FACC15" alt="Tivrin MCP Server" /></a>
-  <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="AI Job Copilot by Tivrin" /></a>
+  <a href="https://tivrin.com/extension"><img src="https://img.shields.io/badge/Browser_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="AI Job Copilot by Tivrin" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Data_License-CC--BY--4.0-16a34a?style=for-the-badge" alt="CC-BY-4.0 License" /></a>
 </p>
 
@@ -554,7 +554,7 @@ Ask your AI assistant: *"Use Tivrin to compare stated median salaries for AI/ML 
 
 Licensed under **CC-BY-4.0** (data) and **MIT** (scripts). When citing this dataset in articles, research, or dashboards, please attribute:
 
-> **Tivrin (2026).** *Global Tech, AI & Finance Stated-Salary Benchmarks 2026.* Live employer-stated compensation dataset. https://tivrin.com · https://github.com/tivrin/global-salary-benchmarks-2026
+> **Tivrin (2026).** *Global Tech, AI & Finance Stated-Salary Benchmarks 2026.* Live employer-stated compensation dataset. https://tivrin.com · https://tivrin.com/reports/hiring-pulse-2026 · https://tivrin.com/extension · https://tivrin.com/download · https://github.com/tivrin/global-salary-benchmarks-2026
 `;
 
   const datasetCard = `---
@@ -586,7 +586,7 @@ size_categories:
 
 This open dataset provides **weekly-updated, employer-stated annual compensation benchmarks** (median, 25th percentile, and 75th percentile) across Software Engineering, AI/ML & Data Science, DevOps, Product Management, Finance, Audit, Accounting, and Management Consulting.
 
-All figures are computed directly from live open full-time job postings on official employer career portals indexed by [**Tivrin**](https://tivrin.com) (**600,000+ open opportunities across 33,000+ employers**) via the public Model Context Protocol endpoint (\`https://tivrin.com/mcp/public\`).
+All figures are computed directly from live open full-time job postings on official employer career portals indexed by [**Tivrin**](https://tivrin.com) (**465,000+ open roles across 34,000+ employers in 21+ global markets**) via the public Model Context Protocol endpoint (\`https://tivrin.com/mcp/public\`).
 
 - **Last Refreshed:** \`${asOf}\`
 - **Role × Market/City Benchmark Cohorts:** ${roleRows.length}
