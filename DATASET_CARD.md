@@ -27,7 +27,7 @@ size_categories:
 
 This open dataset provides **weekly-updated, employer-stated annual compensation benchmarks** (median, 25th percentile, and 75th percentile) across Software Engineering, AI/ML & Data Science, DevOps, Product Management, Finance, Audit, Accounting, and Management Consulting.
 
-All figures are computed directly from live open full-time job postings on official employer career portals indexed by [**Tivrin**](https://tivrin.com) (**465,000+ open roles across 34,000+ employers in 21+ global markets**) via the public Model Context Protocol endpoint (`https://tivrin.com/mcp/public`).
+All figures are computed directly from live open full-time job postings on official employer career portals indexed by [**Tivrin**](https://tivrin.com) (**500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets**) via the public Model Context Protocol endpoint (`https://tivrin.com/mcp/public`).
 
 - **Last Refreshed:** `2026-12-07`
 - **Role × Market/City Benchmark Cohorts:** 50
