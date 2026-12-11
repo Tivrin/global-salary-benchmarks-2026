@@ -15,7 +15,7 @@ tags:
   - finance-salaries
   - benchmarks
   - labor-market
-  - 2026
+  - "2026"
 pretty_name: Tivrin 2026 Global Tech, AI & Finance Stated-Salary Benchmarks
 size_categories:
   - n<1K
