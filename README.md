@@ -15,9 +15,9 @@
 Curated and updated automatically by [**Tivrin**](https://tivrin.com) (**500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets**) via the live public MCP server ([`https://tivrin.com/mcp/public`](https://tivrin.com/mcp/public)). Zero PII, zero self-reported survey distortion, balanced at most 3 postings per employer per cohort.
 
 <p>
-  <a href="https://tivrin.com/tools/salary-calculator"><img src="https://img.shields.io/badge/Salary_Calculator-tivrin.com-111111?style=for-the-badge&logo=safari&logoColor=FACC15" alt="Tivrin Salary Calculator" /></a>
-  <a href="https://github.com/Tivrin/tivrin-mcp-server"><img src="https://img.shields.io/badge/Live_MCP_API-Zero_Sign--In-111111?style=for-the-badge&logo=anthropic&logoColor=FACC15" alt="Tivrin MCP Server" /></a>
-  <a href="https://tivrin.com/extension"><img src="https://img.shields.io/badge/Browser_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="AI Job Copilot by Tivrin" /></a>
+  <a href="https://tivrin.com/tools/salary-calculator"><img src="https://img.shields.io/badge/Salary_Calculator-tivrin.com-111111?style=for-the-badge&logo=safari&logoColor=8FA2FF" alt="Tivrin Salary Calculator" /></a>
+  <a href="https://github.com/Tivrin/tivrin-mcp-server"><img src="https://img.shields.io/badge/Live_MCP_API-Zero_Sign--In-111111?style=for-the-badge&logo=anthropic&logoColor=8FA2FF" alt="Tivrin MCP Server" /></a>
+  <a href="https://tivrin.com/extension"><img src="https://img.shields.io/badge/Browser_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=8FA2FF" alt="AI Job Copilot by Tivrin" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Data_License-CC--BY--4.0-16a34a?style=for-the-badge" alt="CC-BY-4.0 License" /></a>
 </p>
 
